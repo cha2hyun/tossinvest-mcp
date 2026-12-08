@@ -1,6 +1,6 @@
 {
-  "version": "1.2.31",
-  "schema_sha256": "133ec19057e442c341fa8ba5362f527fdb7a6ab51bb658b5e92200e204c20d59",
+  "version": "1.2.32",
+  "schema_sha256": "7ec28c726f51d94bb1175f374b14f6d4793eb9596469e4dcc10792d43d73f7db",
   "contract_sha256": "9e42c559100a49c857f19c989dca196a2a5172ae4fa406b6c4c57535213213ad",
   "operations": [
     "DELETE /api/v1/conditional-orders/{conditionalOrderId}",
