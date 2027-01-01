@@ -245,11 +245,13 @@ index는 실제 계좌값이 아니며 모델 도구 인자에도 들어가지 �
 원화 환산값이므로 응답의 `currency`를 따릅니다. 등락률은 소수비율이며, 데이터가 없는
 항목의 `null`은 0과 구분합니다.
 
-공식 OpenAPI의 조건주문 생성·수정·취소는 일반 주문에 적용된 preview, 별도 사람 승인,
-실행 직전 재검증이 아직 구현되지 않아 MCP 도구로 노출하지 않습니다.
+공식 OpenAPI의 조건주문 생성·수정·취소와 자동매매 전략 생성·삭제(`createStrategy`,
+`deleteStrategy`)는 일반 주문에 적용된 preview, 별도 사람 승인, 실행 직전 재검증이 아직
+구현되지 않아 MCP 도구로 노출하지 않습니다.
 
-공식 API에 추가된 투자자별 순매수·순매도 랭킹(`getInvestorTradingRankings`)과 계좌 거래내역
-(`getTransactions`)도 아직 MCP 도구로 제공하지 않습니다. 입력 검증과 계약 테스트를 갖춘
+공식 API에 추가된 투자자별 순매수·순매도 랭킹(`getInvestorTradingRankings`), 계좌
+거래내역(`getTransactions`), 전략 조회·실행 이력(`getStrategies`, `getStrategy`,
+`getStrategyRuns`)도 아직 MCP 도구로 제공하지 않습니다. 입력 검증과 계약 테스트를 갖춘
 어댑터가 구현되면 별도로 지원합니다. 지원 여부와 사유는
 [API 도구 매핑](openapi/tool-map.json)에 기록하며, 공식 스펙 변경 검사는 계속 적용합니다.
 
@@ -335,7 +337,7 @@ proxy 운영자가 책임져야 합니다.
 버전 전체를 검사합니다. 인증서 보안 업데이트를 기존 배포에 적용하는 방법은
 [TLS 신뢰 저장소 안내](SECURITY.md#outbound-tls-trust)를 확인하세요.
 
-현재 소스는 FastMCP 4.2.11과 MCP Python SDK 2.4를 사용하며, 기존 handshake 방식과
+현재 소스는 FastMCP 4.2.12와 MCP Python SDK 2.4를 사용하며, 기존 handshake 방식과
 `2026-07-28` 프로토콜의 sessionless 연결을 모두 검증합니다. 새 프로토콜에서는 MCP `ping`
 대신 `/healthz` 또는 도구 목록 조회로 연결 상태를 확인하세요.
 

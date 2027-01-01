@@ -170,5 +170,25 @@
   "getCommissions": {
     "kind": "tool",
     "tools": ["get_commissions"]
+  },
+  "getStrategies": {
+    "kind": "unsupported",
+    "reason": "Automated trading strategy listing does not yet have an MCP adapter with validated filters, pagination, and account-scoping tests."
+  },
+  "createStrategy": {
+    "kind": "unsupported",
+    "reason": "Automated trading strategy creation requires preview, human approval, and revalidation safeguards before MCP exposure."
+  },
+  "getStrategy": {
+    "kind": "unsupported",
+    "reason": "Automated trading strategy detail lookup does not yet have an MCP adapter with validated inputs and account-scoping tests."
+  },
+  "deleteStrategy": {
+    "kind": "unsupported",
+    "reason": "Automated trading strategy deletion requires preview, human approval, and revalidation safeguards before MCP exposure."
+  },
+  "getStrategyRuns": {
+    "kind": "unsupported",
+    "reason": "Automated trading strategy run history does not yet have an MCP adapter with validated filters, pagination, and account-scoping tests."
   }
 }

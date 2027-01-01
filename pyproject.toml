@@ -13,9 +13,9 @@ authors = [
   { name = "cha2hyun", email = "cha2hyun.dev@gmail.com" },
 ]
 dependencies = [
-  "anyio>=4.16.0,<5",
+  "anyio>=4.17.0,<5",
   "certifi>=2026.10.19",
-  "fastmcp==4.2.11",
+  "fastmcp==4.2.12",
   "httpx>=0.29.0,<0.30",
   "pydantic>=2.14.4,<3",
   "pydantic-settings>=2.16.4,<3",

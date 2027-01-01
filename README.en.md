@@ -122,11 +122,13 @@ are KRW-converted even for US markets. Returns are decimal ratios; preserve miss
 
 Trading mode adds six preview and execution tools for creating, modifying, and cancelling regular
 orders, for 39 tools in total. The official API's conditional-order create, modify, and cancel
-operations are intentionally not exposed because they do not yet have the same preview, separate
-human approval, and immediate revalidation safeguards.
+operations and automated trading strategy create and delete operations (`createStrategy`,
+`deleteStrategy`) are intentionally not exposed because they do not yet have the same preview,
+separate human approval, and immediate revalidation safeguards.
 
-The official investor trading rankings (`getInvestorTradingRankings`) and account transaction
-history (`getTransactions`) endpoints are not yet exposed as MCP tools. Their adapters still need
+The official investor trading rankings (`getInvestorTradingRankings`), account transaction
+history (`getTransactions`), and strategy read/run-history endpoints (`getStrategies`,
+`getStrategy`, `getStrategyRuns`) are not yet exposed as MCP tools. Their adapters still need
 input validation and contract tests before support is added. The [operation map](openapi/tool-map.json)
 records these limitations explicitly; official specification drift checks remain enabled.
 
@@ -161,7 +163,7 @@ health and approval routes and add firewall, VPN, or gateway authentication.
 
 ## Verification
 
-The current source uses FastMCP 4.2.11 and MCP Python SDK 2.4. Tests cover both legacy handshake
+The current source uses FastMCP 4.2.12 and MCP Python SDK 2.4. Tests cover both legacy handshake
 connections and the `2026-07-28` sessionless protocol. For the latter, use `/healthz` or list tools
 to check connectivity; MCP `ping` is only available on legacy connections.
 
